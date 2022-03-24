@@ -3,3 +3,6 @@ UI 명세서 : [UI명세서](https://github.com/swhCompany/letsgo/wiki/UI%EB%AA%
 DB 명세서 : [DB명세서](https://github.com/swhCompany/letsgo/wiki/DB%EB%AA%85%EC%84%B8%EC%84%9C)   
 API 명세서 :
 UML : 
+
+### **컨벤션**   
+![image](https://user-images.githubusercontent.com/55613591/159835735-917adc38-5a69-46d8-89d8-440d5d3b2e19.png)
